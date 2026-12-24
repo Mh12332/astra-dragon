@@ -1,0 +1,7 @@
+/本地资料/
+*.psd
+*.psb
+*.log
+*.zip
+.DS_Store
+Thumbs.db
